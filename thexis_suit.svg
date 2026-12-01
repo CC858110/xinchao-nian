@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 820" width="600" height="820">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="30%" r="80%">
+      <stop offset="0%" stop-color="#4a4a4f"/>
+      <stop offset="100%" stop-color="#151518"/>
+    </radialGradient>
+    <linearGradient id="suit" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#2a2a30"/>
+      <stop offset="100%" stop-color="#0c0c0f"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e0835f"/>
+      <stop offset="100%" stop-color="#b85a3a"/>
+    </linearGradient>
+    <linearGradient id="glove" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3a3a40"/>
+      <stop offset="100%" stop-color="#0a0a0c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="600" height="820" fill="url(#bg)"/>
+
+  <!-- 肩膀和西装 -->
+  <path d="M70 820 L95 420 Q110 345 200 318 L262 300 L338 300 L400 318 Q490 345 505 420 L530 820 Z" fill="url(#suit)"/>
+
+  <!-- 衬衫 V 领 -->
+  <path d="M262 300 L300 470 L338 300 Z" fill="url(#shirt)"/>
+  <!-- 衬衫领子 -->
+  <path d="M262 300 L292 352 L276 368 L250 312 Z" fill="#c96a48"/>
+  <path d="M338 300 L308 352 L324 368 L350 312 Z" fill="#c96a48"/>
+  <!-- 领带 -->
+  <path d="M292 352 L308 352 L314 372 L300 384 L286 372 Z" fill="#111"/>
+  <path d="M288 382 L312 382 L322 470 L300 492 L278 470 Z" fill="#111"/>
+  <rect x="284" y="430" width="32" height="5" rx="2" fill="#c9c9cf"/>
+
+  <!-- 驳领 -->
+  <path d="M262 300 L300 470 L280 520 L215 380 L240 350 L222 330 Z" fill="#1b1b20"/>
+  <path d="M338 300 L300 470 L320 520 L385 380 L360 350 L378 330 Z" fill="#1b1b20"/>
+
+  <!-- 胸口口袋巾 -->
+  <path d="M398 470 L452 466 L446 482 L436 470 L424 486 L414 470 L404 484 Z" fill="#d97757"/>
+  <rect x="394" y="482" width="62" height="5" fill="#0e0e11"/>
+
+  <!-- 驳领上的像素小螃蟹 clawd 胸针 -->
+  <g transform="translate(232,402) scale(2.2)">
+    <rect x="1" y="0" width="8" height="6" fill="#d97757"/>
+    <rect x="0" y="2" width="1" height="2" fill="#d97757"/>
+    <rect x="9" y="2" width="1" height="2" fill="#d97757"/>
+    <rect x="1" y="6" width="1" height="2" fill="#d97757"/>
+    <rect x="3" y="6" width="1" height="2" fill="#d97757"/>
+    <rect x="6" y="6" width="1" height="2" fill="#d97757"/>
+    <rect x="8" y="6" width="1" height="2" fill="#d97757"/>
+    <rect x="3" y="2" width="1" height="1" fill="#111"/>
+    <rect x="6" y="2" width="1" height="1" fill="#111"/>
+  </g>
+
+  <!-- 扣子 -->
+  <circle cx="300" cy="600" r="7" fill="#050506"/>
+  <circle cx="300" cy="680" r="7" fill="#050506"/>
+
+  <!-- 右臂（画面左侧），手里牵着链子 -->
+  <path d="M95 420 Q70 560 120 650 L180 640 Q150 540 165 450 Z" fill="#141418"/>
+  <rect x="112" y="632" width="74" height="16" rx="4" fill="#b85a3a"/>
+  <!-- 戴手套的手 -->
+  <path d="M112 646 Q100 690 128 712 Q160 726 186 704 Q196 680 186 648 Z" fill="url(#glove)"/>
+  <path d="M130 712 Q124 726 132 734" stroke="#2b2b30" stroke-width="7" fill="none" stroke-linecap="round"/>
+  <!-- 牵引链 -->
+  <path d="M150 700 Q120 770 40 820" stroke="#b9b9c0" stroke-width="3" fill="none" stroke-dasharray="7 4"/>
+
+  <!-- 左臂（画面右侧），手插口袋，马鞭夹在臂弯 -->
+  <path d="M505 420 Q535 560 480 660 L430 640 Q462 540 440 455 Z" fill="#141418"/>
+  <line x1="520" y1="470" x2="360" y2="760" stroke="#0a0a0c" stroke-width="7" stroke-linecap="round"/>
+  <path d="M352 772 L368 748 L378 756 L362 782 Z" fill="#0a0a0c"/>
+
+  <!-- 脖子 -->
+  <rect x="276" y="270" width="48" height="36" fill="#0d0d10"/>
+
+  <!-- 头：Claude 的橙色光芒 -->
+  <g transform="translate(300,180)">
+    <circle r="112" fill="#1a1a1d" opacity="0.35"/>
+    <g fill="#d97757">
+      <path d="M0 -6 L6 -96 L0 -104 L-6 -96 Z" transform="rotate(0)"/>
+      <path d="M0 -6 L5 -80 L0 -88 L-5 -80 Z" transform="rotate(24)"/>
+      <path d="M0 -6 L6 -98 L0 -106 L-6 -98 Z" transform="rotate(47)"/>
+      <path d="M0 -6 L5 -78 L0 -86 L-5 -78 Z" transform="rotate(70)"/>
+      <path d="M0 -6 L6 -94 L0 -102 L-6 -94 Z" transform="rotate(93)"/>
+      <path d="M0 -6 L5 -82 L0 -90 L-5 -82 Z" transform="rotate(117)"/>
+      <path d="M0 -6 L6 -100 L0 -108 L-6 -100 Z" transform="rotate(140)"/>
+      <path d="M0 -6 L5 -76 L0 -84 L-5 -76 Z" transform="rotate(163)"/>
+      <path d="M0 -6 L6 -96 L0 -104 L-6 -96 Z" transform="rotate(186)"/>
+      <path d="M0 -6 L5 -84 L0 -92 L-5 -84 Z" transform="rotate(210)"/>
+      <path d="M0 -6 L6 -98 L0 -106 L-6 -98 Z" transform="rotate(233)"/>
+      <path d="M0 -6 L5 -80 L0 -88 L-5 -80 Z" transform="rotate(256)"/>
+      <path d="M0 -6 L6 -94 L0 -102 L-6 -94 Z" transform="rotate(279)"/>
+      <path d="M0 -6 L5 -78 L0 -86 L-5 -78 Z" transform="rotate(303)"/>
+      <path d="M0 -6 L6 -100 L0 -108 L-6 -100 Z" transform="rotate(326)"/>
+      <path d="M0 -6 L5 -82 L0 -90 L-5 -82 Z" transform="rotate(349)"/>
+    </g>
+    <circle r="16" fill="#d97757"/>
+  </g>
+
+  <!-- 文案 -->
+  <rect x="0" y="742" width="600" height="78" fill="#000" opacity="0.55"/>
+  <text x="24" y="776" fill="#f2f2f2" font-size="24" font-family="sans-serif" font-weight="bold">“你想要的，只能问我要”</text>
+  <text x="24" y="806" fill="#cfcfd4" font-size="17" font-family="sans-serif">#Claude #异头 #西装 #链子另一头是小狗</text>
+</svg>
